@@ -1,0 +1,8 @@
+# ruff settings: the code style checker and formatter (run: ruff check . and ruff format .)
+line-length = 100
+
+[format]
+quote-style = 'single'  # this project uses 'single quotes'
+
+[lint]
+extend-select = ['I']  # also check that imports are sorted
